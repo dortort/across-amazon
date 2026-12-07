@@ -19,6 +19,8 @@ const tocItems = [
     .map((heading) => ({ href: `#${heading.slug}`, label: heading.text })),
   { href: "#about-this-website", label: "About this website" },
 ];
+const cloudflareWebAnalyticsUrl =
+  "https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/";
 const githubPagesDataCollectionUrl =
   "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection";
 ---
@@ -39,12 +41,18 @@ const githubPagesDataCollectionUrl =
       <h2 id="about-this-website">About this website</h2>
       <p>The policy above covers the extension. This section covers the website you are reading.</p>
       <p>
-        This is a static website hosted on GitHub Pages. It sets no cookies, has no analytics and makes no requests to
-        third parties. Every image, style sheet and script comes from this site, and text uses your device’s own fonts.
+        This is a static website hosted on GitHub Pages. It sets no cookies, every image and style sheet comes from
+        this site, and text uses your device’s own fonts.
       </p>
       <p>
         If you switch between the light and dark theme, your choice is kept in your browser’s localStorage, on your
         device only. The site stores nothing else.
+      </p>
+      <p>
+        Each page loads the cookie-free Cloudflare Web Analytics script from static.cloudflareinsights.com and sends
+        aggregate pageview and performance measurements to cloudflareinsights.com. Cloudflare Web Analytics uses no
+        cookies or local storage and does not track individuals across sites, as Cloudflare describes in its{" "}
+        <a href={cloudflareWebAnalyticsUrl}>Web Analytics data collection documentation</a>.
       </p>
       <p>
         GitHub hosts the site and logs and stores visitors’ IP addresses for security purposes, as GitHub describes in

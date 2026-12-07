@@ -223,7 +223,7 @@ Colours come from tokens such as `var(--color-ink)`, `var(--color-muted)`, `var(
 
 ## Rules for every page
 
-- No code comments, no third-party requests, fonts or scripts, no inline styles that hard-code colours.
+- No code comments, no third-party fonts, no third-party scripts or requests beyond the Cloudflare Web Analytics beacon in `Base`, and no inline styles that hard-code colours.
 - Internal links end with a slash: `/faq/`, not `/faq`.
 - The example destination country is always Switzerland (CH, CHF).
 - No personal names, and no email address except `supportEmail` from the config. The developer is "the developer". Support goes to GitHub Issues or `supportEmail`, security reports to private vulnerability reporting.
