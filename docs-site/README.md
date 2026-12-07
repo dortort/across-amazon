@@ -4,7 +4,7 @@ The public website for the Across Amazon Chrome extension: homepage, how it work
 
 Live at <https://across-amazon.dortort.dev>.
 
-It is a static [Astro](https://astro.build) site with no cookies, no analytics and no third-party requests. It has its own `package.json` and lockfile, separate from the extension's.
+It is a static [Astro](https://astro.build) site with no cookies and cookie-free Cloudflare Web Analytics (no other third-party requests or fonts). It has its own `package.json` and lockfile, separate from the extension's.
 
 ## Run it locally
 
